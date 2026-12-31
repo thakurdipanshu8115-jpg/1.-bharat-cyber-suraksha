@@ -1,0 +1,17 @@
+{
+  "name": "Bharat Cyber Suraksha",
+  "short_name": "CyberSuraksha",
+  "start_url": "/1.-bharat-cyber-suraksha/",
+  "scope": "/1.-bharat-cyber-suraksha/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
